@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "703367371976",
+    "project_id": "trimtime-be96b",
+    "storage_bucket": "trimtime-be96b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:703367371976:android:6aaedf0536f095748599fd",
+        "android_client_info": {
+          "package_name": "com.trimtime.trimtimecustomerapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "703367371976-5u9r75vbst2ci8bhoqba3qtgk9nu6mrd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.trimtime.trimtimecustomerapp",
+            "certificate_hash": "62dd6acf15de0e4506be69760b3f4a46bdda5d61"
+          }
+        },
+        {
+          "client_id": "703367371976-nmeolfv1017csetng40l7ml4e831hvok.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvMM_oCftkPPcC2PAt2-7IWLJD16WAp10"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "703367371976-nmeolfv1017csetng40l7ml4e831hvok.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
